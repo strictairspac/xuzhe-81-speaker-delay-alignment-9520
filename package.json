@@ -22,7 +22,9 @@
     "dev": "vite",
     "check": "vue-tsc --noEmit",
     "build": "npm run check && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:handoff": "node --test handoff/engine.test.mjs",
+    "ticket:handoff": "node handoff/generate-ticket.mjs"
   },
   "engines": {
     "node": "22.23.4"
